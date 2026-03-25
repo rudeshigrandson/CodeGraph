@@ -139,7 +139,7 @@ First run downloads the model, then everything runs offline.
 
 
 ## Roadmap
-- [ ] This is initial version no very near prefect many things are still off , when you see the ui server there are many things in unknowns.
+- [ ] This is initial version not even near prefect many things are still off , when you see the ui server there are many things in unknowns.
 - [ ] Incremental indexing (only re-index changed files)
 - [ ] Interactive tree visualization UI
 
